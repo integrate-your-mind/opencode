@@ -5963,6 +5963,18 @@
           },
           "deletions": {
             "type": "number"
+          },
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          },
+          "binary": {
+            "type": "boolean"
+          },
+          "truncated": {
+            "type": "boolean"
           }
         },
         "required": ["file", "before", "after", "additions", "deletions"]
